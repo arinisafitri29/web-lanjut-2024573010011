@@ -63,11 +63,7 @@ Laravel adalah framework PHP yang diciptakan oleh Taylor Otwell dengan konsep MV
 15. **.gitignore** → File untuk mengabaikan folder/file tertentu.  
 
 ---
-
-## 4. Diagram MVC dan Cara Kerjanya
-
-Berikut adalah ilustrasi arsitektur MVC:  
-
+## 4. Diagram MVC dan Cara kerjanya
 ![Diagram MVC](gambar/diagram-mvc.png)
 
 ### Penjelasan Singkat
